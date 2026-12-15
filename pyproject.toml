@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-conventions-rule-extractor"
+version = "0.1.0"
+description = "Scans repository config files including pyproject.toml, package.json, ESLint, Makefile, and CI YAML to synthesize an evidence-backed AGENTS.md rulebook draft"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+repo-conventions-rule-extractor = "repo_conventions_rule_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["repo_conventions_rule_extractor*"]
